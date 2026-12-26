@@ -3,13 +3,13 @@
   <channel>
     <title>helma</title>
     <item>
-      <title>helma 0.1.0</title>
-      <pubDate>Sat, 26 Dec 2026 13:44:27 GMT</pubDate>
-      <sparkle:version>0.1.0</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <title>helma 0.1.1</title>
+      <pubDate>Sat, 26 Dec 2026 23:53:15 GMT</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">First early version. For Macs with Apple Silicon. See the README for how to open it the first time.</description>
-      <enclosure url="https://github.com/helma-ade/helma-electron-releases/releases/download/v0.1.0/helma-0.1.0-arm64.dmg" length="148117310" type="application/octet-stream" sparkle:edSignature="3i032eT87KV4p2Q1OMxrYvMo18ibfiIGVMw7UvJft0B+t3PD7iIX+c0wFqEP9ANsKr9ZQCaGgLrxVPWDjAG3Dg=="/>
+      <description sparkle:format="plain-text">helma no longer asks for your Mac password when it opens.</description>
+      <enclosure url="https://github.com/helma-ade/helma-electron-releases/releases/download/v0.1.1/helma-0.1.1-arm64.dmg" length="148123963" type="application/octet-stream" sparkle:edSignature="N+8YnlP0b8+pPqDFdsOfjTSrKYfDrtZAkv6IDbCLpmTrLmtg5ryZ/JBCobWek3mDr4AHryERqj+q817innqFDQ=="/>
     </item>
   </channel>
 </rss>
